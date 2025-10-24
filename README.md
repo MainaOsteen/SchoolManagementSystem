@@ -11,24 +11,20 @@ A modular full-stack web application designed to streamline academic operations 
 - ✅ **Fee Tracking** — Record and sort payments using an AVL tree for efficient reporting
 - ✅ **Library System** — Borrow and return books using a stack and hash map
 - ✅ **Performance Analytics** — Rank students with a max heap and model subject prerequisites using a graph
-- ✅ **Unified Dashboard** — All modules accessible from a single responsive `index.html` page
+- ✅ **Unified Dashboard** — All modules accessible from a single responsive `MainApp.java` page
 - ✅ **Accessibility** — Labeled forms, semantic HTML, and mobile-friendly layout
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Layer     | Technology         |
-|-----------|--------------------|
-| Backend   | Node.js, Express.js |
-| Frontend  | HTML, CSS, JavaScript |
+
 | Data Structures | Hash Table, Queue, AVL Tree, Stack, Max Heap, Graph |
 
 ---
 
 ## 📁 Folder Structure
 
-SchoolManagementSystem/ ├── backend/ │ ├── controllers/ # Logic for each module │ ├── routes/ # API endpoints │ ├── utils/ # Data structure implementations │ └── app.js # Express server setup ├── frontend/ │ └── public/ │ ├── index.html # Unified dashboard │ ├── styles.css # Global styles │ └── scripts/ # JS files for each module │ ├── register.js │ ├── course.js │ ├── fee.js │ ├── library.js │ └── analytics.js ├── docs/ │ ├── design_document.md │ ├── performance_report.md │ └── ethical_reflection.md └── README.md
 
 ---
 
@@ -36,8 +32,8 @@ SchoolManagementSystem/ ├── backend/ │ ├── controllers/ # Logic fo
 
 ### Prerequisites
 
-- Node.js (v18+ recommended)
-- A modern browser (Chrome, Edge, Firefox)
+
+-Netbeans
 
 ### Installation
 
